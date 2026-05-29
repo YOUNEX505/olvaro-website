@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ميدفاكتوري | طلب استرجاع أو استبدال</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+    <header class="header">
+        <div class="top-bar">
+            <p class="welcome">أهلًا بك في ميدفاكتوري — مستلزمات طلاب طب الأسنان</p>
+            <div class="currency">EGP</div>
+        </div>
+        <nav class="nav">
+            <a href="index.html#home" class="logo">ميدفاكتوري</a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">الرئيسية</a></li>
+                <li><a href="index.html#models">المنتجات</a></li>
+                <li><a href="index.html#about">عن الشركة</a></li>
+                <li><a href="returns.html">الاسترجاع والاستبدال</a></li>
+                <li><a href="index.html#contact">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-actions">
+                <span class="wishlist-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="returns" class="returns">
+            <div class="returns-inner">
+                <h2>طلب استرجاع أو استبدال</h2>
+                <p class="returns-intro">لو حابب تسترجع أو تبدّل منتج، املأ البيانات التالية وسيقوم فريق خدمة العملاء بالتواصل معك لتأكيد الطلب وتوضيح الخطوات.</p>
+
+                <form class="returns-form" onsubmit="return false;">
+                    <div class="returns-type">
+                        <label class="returns-type-option">
+                            <input type="radio" name="requestType" value="return" checked>
+                            <span>استرجاع منتج</span>
+                        </label>
+                        <label class="returns-type-option">
+                            <input type="radio" name="requestType" value="exchange">
+                            <span>استبدال منتج</span>
+                        </label>
+                    </div>
+
+                    <div class="returns-fields">
+                        <div class="field">
+                            <label>الاسم بالكامل</label>
+                            <input type="text" placeholder="مثال: أحمد محمد علي" required>
+                        </div>
+                        <div class="field">
+                            <label>رقم الموبايل (واتساب)</label>
+                            <input type="tel" placeholder="01XXXXXXXXX" required>
+                        </div>
+                        <div class="field">
+                            <label>البريد الإلكتروني (اختياري)</label>
+                            <input type="email" placeholder="email@example.com">
+                        </div>
+                        <div class="field">
+                            <label>رقم الطلب (إن وُجد)</label>
+                            <input type="text" placeholder="مثال: MF-2026-1234">
+                        </div>
+                        <div class="field">
+                            <label>نوع المنتج</label>
+                            <select>
+                                <option>اختر المنتج</option>
+                                <option>طقم أسنان صناعية</option>
+                                <option>وجه صناعي للتدريب</option>
+                                <option>مفصل فكي (Articulator)</option>
+                                <option>أدوات أو مستلزمات معملية أخرى</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label>سبب الاسترجاع / الاستبدال</label>
+                            <textarea rows="4" placeholder="اكتب لنا المشكلة أو سبب طلب الاسترجاع/الاستبدال بالتفصيل..."></textarea>
+                        </div>
+                        <div class="field">
+                            <label>اكتب عنوان الاستلام</label>
+                            <textarea rows="3" placeholder="المحافظة، المدينة، العنوان بالتفصيل"></textarea>
+                        </div>
+                        <div class="field">
+                            <label>ملاحظات إضافية (اختياري)</label>
+                            <textarea rows="3" placeholder="أي ملاحظات أو تفاصيل تحب تبلغنا بيها"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="returns-submit">
+                        <button type="submit" class="btn">إرسال طلب الاسترجاع / الاستبدال</button>
+                        <p>بعد إرسال الطلب، فريق ميدفاكتوري هيتواصل معك في خلال ١–٢ يوم عمل لتأكيد البيانات وترتيب الاستلام أو الاستبدال.</p>
+                    </div>
+                </form>
+
+                <p class="returns-note">سياسة الاسترجاع والاستبدال قد تختلف حسب العروض والـ Bundles الخاصة. هنوضح لك أي استثناءات وقت تأكيد الطلب.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>عن ميدفاكتوري </h4>
+                <p>ميدفاكتوري هي شركة متخصصة في تصنيع وتسويق منتجات العناية بالأسنان والفم واللثة والأسنان الصناعية لطلاب طب الأسنان.</p>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="index.html#home">الرئيسية</a></li>
+                    <li><a href="index.html#models">المنتجات</a></li>
+                    <li><a href="index.html#about">عن الشركة</a></li>
+                    <li><a href="returns.html">الاسترجاع والاستبدال</a></li>
+                    <li><a href="index.html#contact">تواصل معنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
